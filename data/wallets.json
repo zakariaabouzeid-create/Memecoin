@@ -1,0 +1,9 @@
+{
+  "wallets": [
+    {
+      "address": "REPLACE_WITH_SOLANA_WALLET_ADDRESS",
+      "label": "example-smart-money-1",
+      "notes": "Add up to ~50 curated wallets here. Remove this example before running."
+    }
+  ]
+}

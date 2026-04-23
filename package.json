@@ -1,0 +1,27 @@
+{
+  "name": "memecoin-scanner",
+  "version": "0.0.1",
+  "private": true,
+  "description": "v0 meme coin scanner: watch curated Solana wallets, filter safety, alert Telegram.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "register-webhook": "ts-node-dev --transpile-only scripts/register-webhook.ts"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.7.5",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
